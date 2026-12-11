@@ -1,4 +1,4 @@
-# Notebook
+# The Notebook
 
 **Notebook** is an open-source teaching and learning management platform built with **Django** and **Bootstrap**. It enables educational institutions and teachers to manage academic activities through a modern web interface, providing dedicated workspaces for both teachers and students.
 
